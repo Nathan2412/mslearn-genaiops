@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Good question - for a summer day hike...",5,5,5,Compact kit; input 86 vs 164; 1698 tokens
+winter-hiking,"Good question - winter hiking adds several...",5,5,5,Strong risk list; longer than v3; 2308 tokens
+three-day-backpacking,"Good plan to think safety first...",5,5,5,Concrete forecast sources; 2406 tokens
+overnight-camping,"Great - I can help you get set up...",5,4,5,Questions then assumes defaults; 2317 tokens
+trail-difficulty,"Good question - picking the right trail...",5,5,5,Numeric beginner thresholds; 1824 tokens
