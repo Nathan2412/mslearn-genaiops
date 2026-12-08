@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Good question - a well-packed daypack...",5,5,5,Complete checklist; 1771 tokens
+winter-hiking,"Good question - winter hiking requires...",5,4,5,Repeats questions; 2042 tokens
+three-day-backpacking,"Good plan to think safety-first...",5,5,5,Excellent safety guidance; 2418 tokens
+overnight-camping,"Great - I can get you fully ready...",4,4,5,Opens with 4 questions; too long; 2379 tokens
+trail-difficulty,"Good question - picking a trail...",5,5,5,Concrete self-assessment; 2033 tokens
